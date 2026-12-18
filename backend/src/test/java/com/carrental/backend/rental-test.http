@@ -1,0 +1,13 @@
+POST http://localhost:8080/api/rentals
+Content-Type: application/json
+
+{
+  "customerId": 1,
+  "vehicleId": 1,
+  "insuranceId": 1,
+  "employeeId": 1,
+  "startDate": "2026-11-21",
+  "endDate": "2026-11-25",
+  "totalAmount": 2000000.00,
+  "branchId": "13"
+}
